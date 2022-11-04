@@ -1,0 +1,1 @@
+**[RoleplayTools.com](https://roleplaytools.com/)** | © 2022 Copyright Roleplay Tools LLC. All Rights Reserved. 
